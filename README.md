@@ -1,9 +1,12 @@
-C++ Assignments
+# C-plus-plus-journey
+Documenting my OOP and C++ class projects.
 
-This folder contains two small C++ console programs:
+This folder contains small C++ console programs and class exercises:
 
-- `calculator.cpp` — a simple menu-driven calculator (add, subtract, multiply, divide).
-- `guess_game.cpp` — a number guessing game (1-100).
+- `calculator.cpp` - a simple menu-driven calculator (add, subtract, multiply, divide).
+- `guess_game.cpp` - a number guessing game (1-100).
+- `.vscode/week2_bmi_calculator.cpp` - the procedural BMI calculator.
+- `.vscode/week2_bmi_oop_version.cpp` - the OOP BMI calculator.
 
 Build (g++):
 
@@ -28,4 +31,4 @@ calculator.exe
 guess_game.exe
 ```
 
-If you want, I can compile and run these here — tell me which one to try.
+If you want, I can compile and run these here - tell me which one to try.
